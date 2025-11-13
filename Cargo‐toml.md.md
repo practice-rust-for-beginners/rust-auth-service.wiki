@@ -1,5 +1,4 @@
 
-# 📄 `Cargo-toml.md`
 
 # 🧾 Cargo.toml — Project Manifest
 
