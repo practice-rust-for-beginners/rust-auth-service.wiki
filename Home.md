@@ -1,5 +1,4 @@
 
-### 📘 `Project-Structure.md`
 
 # 🧭 Rust Auth Service — Project Structure & File Roles
 
